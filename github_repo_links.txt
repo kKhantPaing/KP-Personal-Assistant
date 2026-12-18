@@ -1,0 +1,4 @@
+"Practical ML Summer Program — Final Project (Team_TKH)", https://github.com/ML-Summer-School-by-WAI/Practical-ML-by-WAI
+"Hate Speech App", https://github.com/kKhantPaing/HSapp
+"KP Personal Assistant", https://github.com/kKhantPaing/KP-Personal-Assistant
+"BDMS_CSharp (Contributor)", https://github.com/one-project-one-month/BDMS_CSharp

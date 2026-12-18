@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "local_readme_hash": "fc22658917723c3fab38ec2b98b1d47c993438531551297e754e48663fae6e01",
+  "repos_list_hash": "fc54b0d27012fb3d94c7c9417916e92b109a33e6e147e94a6073a5549d74cc2b",
+  "repos": {
+    "https://github.com/ML-Summer-School-by-WAI/Practical-ML-by-WAI": {
+      "name": "Practical ML Summer Program — Final Project (Team_TKH)",
+      "summary": "**Overview**\nThis repository archives the final projects completed by students for the Practical Machine Learning course, which was organized as part of the WAI Myanmar Team's ML Summer Program. The educational initiative ran over a 20-day period from June 22, 2025, to August 31, 2025, featuring 90-minute daily sessions. Out of 300 total applicants, 90 participants were chosen to join the program. The curriculum was designed and instructed by Thar Htet San, with operational assistance provided by a team of seven WAI volunteers. \n\n**Key Features**\n- Hands-on machine learning educational program tailored for beginners.\n- Structured final projects developed collaboratively by multiple student teams, including Team AI, Team_KPH, Team_TKH, Team_YTK, Team-KMM, Fantastic Three, ML_Heros, Mysterious_Eggs, old_ucsyers, T9, Team MMT, and team_mdy.\n- Comprehensive student roster mapping participant IDs, names, avatars, and associated GitHub profiles for every participating group.\n\n**Tech Stack**\n- GitHub (repository hosting and team profiling)\n- Markdown (documentation)",
+      "fetched_at": 1797588431.5946033,
+      "etag": "\"0f1e69796775fda8fafb4ac68891c2caf2af44e4\"",
+      "content_hash": "7aa07a1fd24e14bf412c101928349ca8fca1d670c0a77f777cf3465797cfb7f1",
+      "status": "ok"
+    },
+    "https://github.com/kKhantPaing/HSapp": {
+      "name": "Hate Speech App",
+      "summary": "## Overview\n\nHSapp is a Streamlit web application designed to detect toxic Myanglish text. The app loads a pre-trained TensorFlow model (`modelv3.h5`) and a tokenizer (`tokenizer.pickle`) to classify user-entered text as either toxic or non-toxic, displaying the result via preset messages in Burmese.\n\n## Key Features\n\n- **Web Interface:** Streamlit-based UI for interactive user input and prediction.\n- **Trained Model Inference:** Utilizes a Keras model (`modelv3.h5`) loaded with `compile=False` for inference.\n- **Text Preprocessing:** Loads a pickled tokenizer, converts user input into token IDs, and pads sequences to a length of 100.\n- **Language Target:** Processes and predicts on Myanglish input.\n- **Accessibility:** Available via a hosted web link or local execution.\n\n## Tech Stack\n\n- **Python:** 3.9 or newer recommended\n- **Streamlit:** Web framework for the UI\n- **TensorFlow:** Version `2.19.0` for model inference\n- **Keras Preprocessing:** Required for handling the saved tokenizer",
+      "fetched_at": 1797588431.5946033,
+      "etag": "\"714d0c10994262b2e76445a4191db396bd2bc48e\"",
+      "content_hash": "adac4e1040b50b9f455b9492e78ca140c9efeb3a3313766ec9248ae7562d5bb1",
+      "status": "ok"
+    },
+    "https://github.com/kKhantPaing/KP-Personal-Assistant": {
+      "name": "KP Personal Assistant",
+      "summary": "**Overview**\nKP Personal Assistant is a grounded, streaming AI portfolio assistant that answers questions about Kaung Khant Paing (KP) using his verified profile (`data.md`) and summarized pinned GitHub repositories (`github_repo_links.txt`).\n\n**Key Features**\n- Grounded Q&A placing `<knowledge_base>` inside Gemini `system_instruction` with inline source citations and prompt-injection guardrails.\n- Persistent schema v2 JSON caching (`cached_summaries.json`) with per-entry TTL, HTTP ETag validation, atomic writes, and failure isolation.\n- Resilient GitHub README fetching via REST API (`ETag` + optional `GITHUB_TOKEN`), `raw.githubusercontent.com` fallback, and local `README.md` fast-path for the self-repository.\n- Real-time streaming with exponential backoff retries and pre-stream fallback (`gemini-4-hydrogen` to `gemini-3.5-flash-lite`).\n\n**Tech Stack**\n- **Language & UI:** Python, Streamlit\n- **LLM SDK:** Google Gen AI SDK (`google-genai`) using `gemini-4-hydrogen` and `gemini-3.5-flash-lite`\n- **Networking & Testing:** `requests`, `pytest`",
+      "fetched_at": 1797587947.754,
+      "etag": null,
+      "content_hash": "fc22658917723c3fab38ec2b98b1d47c993438531551297e754e48663fae6e01",
+      "status": "ok"
+    },
+    "https://github.com/one-project-one-month/BDMS_CSharp": {
+      "name": "BDMS_CSharp (Contributor)",
+      "summary": "## Overview\n\nBDMS C# is a C# .NET software project featuring an API component (`BDMS.Api`) and a test suite. It uses Docker to run a Microsoft SQL Server 2022 database instance locally for development and data persistence.\n\n## Key Features\n\n- **Local Database Environment:** Integrates with Docker Compose to provision and run SQL Server 2022 at `localhost,1433` pre-configured with a local development SQL Server database (`BDMS`).\n- **RESTful API Service:** Provides a runnable backend service via the `BDMS.Api` project.\n- **Automated Testing:** Supports executing unit or integration tests via the .NET CLI.\n- **New Developer Setup Workflow:** Includes straightforward commands to spin up infrastructure, restore dependencies, start the API, and execute tests.\n\n## Tech Stack\n\n- **Language:** C#\n- **Framework:** .NET (`dotnet`)\n- **Database:** Microsoft SQL Server 2022\n- **Containerization:** Docker and Docker Compose",
+      "fetched_at": 1797588431.5946033,
+      "etag": "\"b87e0cf2c28cb999cd142edd3ef1b75ac17eca06\"",
+      "content_hash": "8ef817b95a334199e91b1b0cf0caac355ed60d82c711a16b0bedbb5f195c7bed",
+      "status": "ok"
+    }
+  }
+}
